@@ -1809,6 +1809,15 @@
       "holders": 16,
       "holders_unique": 154,
       "apy": 0.42
+    },
+    {
+      "t": "2027-01-01",
+      "nav": 1.002302,
+      "capital": 25390,
+      "supply": 25331,
+      "holders": 16,
+      "holders_unique": 154,
+      "apy": 0.41
     }
   ]
 }
